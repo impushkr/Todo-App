@@ -1,0 +1,55 @@
+.list{
+    display: flex;
+    gap: 30px;
+}
+.listblock{
+    display: flex;
+    justify-content:space-between;
+    margin-left:-45px;
+    margin-top: 3px;
+    border-radius: 10px;
+    height: 34px;
+    align-items: center;
+    background-color:rgb(239, 239, 239);
+
+}
+
+
+.deletebtn{
+height: 25px;
+width: 25px;
+background-color: transparent;
+border: none;
+margin-right:5px;
+}
+.deletebtn img {
+  width: 15px;
+  height: 20px;
+  object-fit: contain;
+}
+
+
+
+
+.line{
+    text-decoration:line-through;
+}
+
+.searchbar{
+    height: 40px;
+    width: 249px;
+    border-radius:10px 0px 0px 10px;
+    padding-left: 15px;
+}
+
+.btn{
+    margin-left: 5px;
+    height: 44.5px;
+    width: 65px;
+    border-radius: 0px 10px 10px 0px;
+    background-color: rgb(86, 86, 252);
+    color: white;
+    border: none;
+
+
+}
